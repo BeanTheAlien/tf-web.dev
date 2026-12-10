@@ -1,6 +1,13 @@
 # tf-web
 Team Fortress 2 HTML port.
 
+# PLEASE READ
+This project has been abandoned. I'm considering revisiting it with a port to TS, but I've dedicated most of my time to my other projects.
+
+If anyone wants to continue the legacy, I will happily redirect people to the new project.
+
+Only reason I keep this repo non-archived is if people want to contribute to the main repo.
+
 # tf-web version 0.1.8 prototype
 
 This recreation of Team Fortress 2 is a loyal port to HTML using the Babylon.js engine.
